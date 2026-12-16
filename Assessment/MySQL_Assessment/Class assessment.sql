@@ -1,3 +1,4 @@
+# Daily assessment 1
 create database Employees;
 use Employees;
 create table employee 
